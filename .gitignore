@@ -21,3 +21,15 @@ ENV/
 *~
 .env
 .env.*
+wheelhouse
+
+# скачивается ноутбуками / скриптами заданий
+requirements_2026_27_for_colab_small.txt
+tasks/base_task02/youtube_trending_mediterranean.csv
+tasks/base_task02/public_tests/
+tasks/base_task02/public_tests.zip
+
+# артефакты локального прогона тестов задания 1
+tasks/base_task01/problem_6/python_intro_public_test/results.json
+tasks/base_task01/problem_6/python_intro_public_test/*_check/output/
+tasks/base_task01/problem_7/python_intro_public_test/07_test_task7_check/output/task7.py
