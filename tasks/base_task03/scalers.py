@@ -27,7 +27,7 @@ class MinMaxScaler:
         scaled data, size (num_obj, num_features)
         """
         shifted = np.asarray(data, dtype=np.float64) - self.data_min
-        return _safe_divide(shifted, np.broadcast_to(self.data_range, shifted.shape))
+        return _safe_divide(shifted, self.data_range)
 
 
 class StandardScaler:
@@ -50,4 +50,4 @@ class StandardScaler:
         scaled data, size (num_obj, num_features)
         """
         centered = np.asarray(data, dtype=np.float64) - self.mean
-        return _safe_divide(centered, np.broadcast_to(self.std, centered.shape))
+        return _safe_divide(centered, self.std)
